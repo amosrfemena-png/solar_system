@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+    perspective:1000px;
+}
+
+/* SOLAR SYSTEM */
+.solar-system{
+    position:relative;
+    width:1000px;
+    height:1000px;
+
+    transform:rotateX(65deg);
+    transform-style:preserve-3d;
+}
+
+/* SUN */
+.sun{
+    position:absolute;
+    top:50%;
+    left:50%;
+
+    width:120px;
+    height:120px;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+    background:radial-gradient(circle,#ffd700,#ff8c00);
+
+    box-shadow:
+    0 0 30px #ff8c00,
+    0 0 60px #ff8c00;
+
+    z-index:100;
+}
+
+/* ORBITS */
+.orbit{
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+    border:1px dashed rgba(255,255,255,.25);
+}
+
+/* ORBIT SIZES */
+
+.orbit1{width:180px;height:120px;}
+.orbit2{width:260px;height:160px;}
+.orbit3{width:340px;height:200px;}
+.orbit4{width:420px;height:240px;}
+.orbit5{width:520px;height:300px;}
+.orbit6{width:620px;height:350px;}
+.orbit7{width:720px;height:400px;}
+.orbit8{width:820px;height:450px;}
+
+/* ROTATING WRAPPER */
+
+.rotator{
+    position:relative;
+    width:100%;
+    height:100%;
+    animation:orbit linear infinite;
+}
+
+/* PLANETS */
+
+.planet{
+    position:absolute;
+
+    top:50%;
+    right:-15px;
+
+    border-radius:50%;
+}
+
+/* PLANET SIZES */
+
+.planet1{
+    width:15px;
+    height:15px;
+    background:#b0b0b0;
+}
+
+.planet2{
+    width:25px;
+    height:25px;
+    background:#d4a373;
+}
+
+.planet3{
+    width:28px;
+    height:28px;
+    background:#1e90ff;
+}
+
+.planet4{
+    width:24px;
+    height:24px;
+    background:#ff4500;
+}
+
+.planet5{
+    width:45px;
+    height:45px;
+    background:#ffa500;
+}
+
+.planet6{
+    width:40px;
+    height:40px;
+    background:#f5deb3;
+}
+
+.planet7{
+    width:35px;
+    height:35px;
+    background:#00ced1;
+}
+
+.planet8{
+    width:35px;
+    height:35px;
+    background:#4169e1;
+}
+
+/* LABELS */
+
+.label{
+    position:absolute;
+    top:120%;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:white;
+    font-size:12px;
+    white-space:nowrap;
+}
+
+.label-sun{
+    color:#ffd700;
+}
+
+/* SPEEDS */
+
+.mercury-speed{
+    animation-duration:6s;
+}
+
+.venus-speed{
+    animation-duration:10s;
+}
+
+.earth-speed{
+    animation-duration:14s;
+}
+
+.mars-speed{
+    animation-duration:18s;
+}
+
+.jupiter-speed{
+    animation-duration:22s;
+}
+
+.saturn-speed{
+    animation-duration:26s;
+}
+
+.uranus-speed{
+    animation-duration:30s;
+}
+
+.neptune-speed{
+    animation-duration:34s;
+}
+
+/* ANIMATION */
+
+@keyframes orbit{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
